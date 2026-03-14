@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ColorValue</string>
+    <string name="add_new_card">Add New Card</string>
+    <string name="color_name_hint">Color Name</string>
+    <string name="add_color_btn">Add Color</string>
+</resources>

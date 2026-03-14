@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.colorvalue.app-mergeDebugResources-46:/layout/activity_main.xml",
+        "source": "com.example.colorvalue.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.colorvalue.app-mergeDebugResources-46:/layout/fragment_add_color.xml",
+        "source": "com.example.colorvalue.app-main-49:/layout/fragment_add_color.xml"
+    },
+    {
+        "merged": "com.example.colorvalue.app-mergeDebugResources-46:/layout/item_color.xml",
+        "source": "com.example.colorvalue.app-main-49:/layout/item_color.xml"
+    },
+    {
+        "merged": "com.example.colorvalue.app-mergeDebugResources-46:/layout/fragment_details.xml",
+        "source": "com.example.colorvalue.app-main-49:/layout/fragment_details.xml"
+    },
+    {
+        "merged": "com.example.colorvalue.app-mergeDebugResources-46:/layout/fragment_main.xml",
+        "source": "com.example.colorvalue.app-main-49:/layout/fragment_main.xml"
+    }
+]

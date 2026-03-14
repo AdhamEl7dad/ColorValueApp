@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/mainFragment">
+
+    <fragment
+        android:id="@+id/mainFragment"
+        android:name="com.example.colorvalue.ui.main.MainFragment"
+        android:label="ColorValue"
+        tools:layout="@layout/fragment_main">
+
+        <action
+            android:id="@+id/action_mainFragment_to_addColorFragment"
+            app:destination="@id/addColorFragment" />
+
+        <action
+            android:id="@+id/action_mainFragment_to_detailsFragment"
+            app:destination="@id/detailsFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/addColorFragment"
+        android:name="com.example.colorvalue.ui.add.AddColorFragment"
+        android:label="Add New Card"
+        tools:layout="@layout/fragment_add_color" />
+
+    <fragment
+        android:id="@+id/detailsFragment"
+        android:name="com.example.colorvalue.ui.details.DetailsFragment"
+        android:label="ColorValue"
+        tools:layout="@layout/fragment_details">
+
+        <argument
+            android:name="colorId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+
+    </fragment>
+
+</navigation>
